@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quote Desk Agents</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;background:#10151f;color:#e6e9ef}
+textarea,select,input,button{font:inherit;background:#1b2332;color:#e6e9ef;border:1px solid #33405a;border-radius:6px;padding:.5rem}
+textarea{width:100%;height:5.5rem}button{background:#4f8cff;border:0;cursor:pointer}.row{display:flex;gap:.6rem;flex-wrap:wrap;margin:.6rem 0}
+.card{background:#171e2c;border-radius:8px;padding:1rem;margin:.8rem 0}.lbl{color:#8db6ff;font-weight:600}.pill{padding:.1rem .5rem;border-radius:99px;font-weight:700}
+.quote{background:#1f7a4d}.hold{background:#a35a00}.ask{background:#2d5fb3}.note{color:#9aa4b8;font-size:.9rem}code{background:#1b2332;padding:0 .3rem}</style></head><body>
+<h1>Quote Desk Agents</h1>
+<p class="note">Six small agents (intake, matcher, policy, reply, guard, follow-up), a human approval queue and an orchestrator read a client request, match it to a rate card, and decide: quote, ask, or hold for the freelancer. Synthetic rate card. Nothing is ever sent. Built for the Zyrelyx Global AI Hackathon by Team Vaslix.</p>
+<div class="card"><div class="lbl">Try a client message</div>
+<textarea id="t">bhai landing page ka kaam chalu karo aur ek about page bhi add kar dena, same price me ho jayega na?</textarea>
+<div class="row"><select id="f"><option>whatsapp</option><option>email</option><option>voice</option><option>form</option></select>
+<select id="l"><option value="hinglish">Hinglish</option><option value="en">English</option><option value="hi">Hindi</option></select>
+<label>Signed scope: <select id="s"><option>WEB-LAND</option><option>LOGO</option><option>SOCIAL-10</option><option>VIDEO-EDIT</option><option>COPY</option></select></label>
+<button id="go">Run agents</button></div></div>
+<div id="out"></div>
+<div class="card"><div class="lbl">Accuracy on the sample cases</div><div id="ev" class="note">loading...</div></div>
+<p class="note">Code and tests: see the repository linked in the Devpost submission. Scorer in use: <span id="sc"></span>.</p>
+<script>
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+document.getElementById('go').onclick=async()=>{
+ const o=document.getElementById('out');o.innerHTML='<div class="card">running...</div>';
+ const r=await fetch('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:t.value,format:f.value,language:l.value,signed_scope:[s.value]})});
+ const d=await r.json();if(d.error){o.innerHTML='<div class="card">'+esc(d.error)+'</div>';return}
+ document.getElementById('sc').textContent=d.scorer;
+ o.innerHTML='<div class="card"><div class="lbl">Decision</div><p><span class="pill '+d.action+'">'+d.action.toUpperCase()+'</span> '+(d.total?'INR '+d.total+' ':'')+'<span class="note">'+esc(d.reason)+'</span></p>'
+ +'<div class="lbl">Draft reply ('+esc(d.reply_language)+', not sent)</div><p>'+esc(d.draft_reply)+'</p>'
+ +(d.needs_human_approval?'<p class="note">Goes to the freelancer approval queue first.</p>':'')
+ +'<div class="lbl">Matches</div><p>'+d.candidates.map(c=>'<code>'+esc(c.sku)+' '+c.confidence+'</code>').join(' ')+'</p>'
+ +'<div class="lbl">Agent messages</div><p class="note">'+d.bus.map(b=>esc(b.from)+' &rarr; '+esc(b.to)+' ('+esc(b.kind)+')').join('<br>')+'</p>'
+ +(d.degraded?'<p class="note">SIE was unavailable, so the keyword scorer was used.</p>':'')+'</div>';
+};
+fetch('/api/eval').then(r=>r.json()).then(e=>{ev.innerHTML='Everyday requests: '+e.easy.passed+'/'+e.easy.total+'. Paraphrased requests with no keyword overlap: '+e.paraphrase.passed+'/'+e.paraphrase.total+' (scorer: '+esc(e.easy.embedder)+').';sc.textContent=e.easy.embedder});
+</script></body></html>
