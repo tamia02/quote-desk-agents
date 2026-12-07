@@ -1,0 +1,18 @@
+{
+  "currency": "INR",
+  "items": [
+    {"sku": "LOGO", "name": "logo design", "name_hi": "लोगो डिज़ाइन", "name_hinglish": "logo design", "keywords": ["logo", "लोगो", "brand mark"], "price": 8000},
+    {"sku": "LOGO-REV", "name": "logo extra revision round", "name_hi": "लोगो में एक और बदलाव राउंड", "name_hinglish": "logo mein ek aur revision round", "keywords": ["logo revision", "revision", "changes to logo", "बदलाव"], "price": 1500},
+    {"sku": "WEB-LAND", "name": "landing page", "name_hi": "लैंडिंग पेज", "name_hinglish": "landing page", "keywords": ["landing page", "one page website", "single page site"], "price": 15000},
+    {"sku": "WEB-PAGE", "name": "extra website page", "name_hi": "वेबसाइट का एक अतिरिक्त पेज", "name_hinglish": "website ka ek extra page", "keywords": ["extra page", "additional page", "new page", "about page"], "price": 3000},
+    {"sku": "SOCIAL-10", "name": "10 social media posts", "name_hi": "10 सोशल मीडिया पोस्ट", "name_hinglish": "10 social media posts", "keywords": ["instagram posts", "social posts", "social media post", "posts"], "price": 5000},
+    {"sku": "VIDEO-EDIT", "name": "short video edit", "name_hi": "छोटा वीडियो एडिट", "name_hinglish": "short video edit", "keywords": ["reel", "video edit", "short video", "वीडियो"], "price": 4000},
+    {"sku": "COPY", "name": "website copywriting", "name_hi": "वेबसाइट कॉपीराइटिंग", "name_hinglish": "website copywriting", "keywords": ["copy", "content writing", "website text", "कॉपी"], "price": 2500}
+  ],
+  "rules": {
+    "max_discount_pct": 10,
+    "scope_creep_requires_approval": true,
+    "min_match_confidence": 0.6,
+    "auto_quote_limit": 20000
+  }
+}

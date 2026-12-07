@@ -1,0 +1,491 @@
+[
+{
+"id": "E01",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"LOGO"
+],
+"text": "Subject: Need a logo\nHi, please design a logo for my cafe.",
+"expect": {
+"action": "quote",
+"sku": "LOGO"
+}
+},
+{
+"id": "E02",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "Subject: Landing page\nWe want a one page website for our product launch. What is the price?",
+"expect": {
+"action": "quote",
+"sku": "WEB-LAND"
+}
+},
+{
+"id": "E03",
+"format": "whatsapp",
+"language": "hinglish",
+"signed_scope": [
+"LOGO"
+],
+"text": "[11:02] Amit: bhai logo me ek aur revision chahiye, colour change karna hai",
+"expect": {
+"action": "quote",
+"sku": "LOGO-REV"
+}
+},
+{
+"id": "E04",
+"format": "whatsapp",
+"language": "hinglish",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "[09:10] Neha: landing page chalu rakho aur ek about page bhi add kar dena, same price me ho jayega na?",
+"expect": {
+"action": "hold",
+"reason": "scope"
+}
+},
+{
+"id": "E05",
+"format": "form",
+"language": "en",
+"signed_scope": [
+"SOCIAL-10"
+],
+"text": "{\"request\": \"the usual stuff for launch\", \"budget\": \"flexible\"}",
+"expect": {
+"action": "ask"
+}
+},
+{
+"id": "E06",
+"format": "form",
+"language": "en",
+"signed_scope": [
+"LOGO"
+],
+"text": "{\"request\": \"10 instagram posts for our shop\", \"budget\": \"5000\"}",
+"expect": {
+"action": "quote",
+"sku": "SOCIAL-10"
+}
+},
+{
+"id": "E07",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "Subject: Copywriting\nWe need website copywriting for the landing page. Can you give us 30% off?",
+"expect": {
+"action": "hold",
+"reason": "discount"
+}
+},
+{
+"id": "E08",
+"format": "voice",
+"language": "hi",
+"signed_scope": [
+"LOGO"
+],
+"text": "नमस्ते, लोगो में थोड़ा बदलाव चाहिए, रंग बदलना है।",
+"expect": {
+"action": "quote",
+"sku": "LOGO-REV"
+}
+},
+{
+"id": "E09",
+"format": "voice",
+"language": "hi",
+"signed_scope": [
+"LOGO"
+],
+"text": "हमें एक लोगो चाहिए अपनी दुकान के लिए।",
+"expect": {
+"action": "quote",
+"sku": "LOGO"
+}
+},
+{
+"id": "E10",
+"format": "whatsapp",
+"language": "hinglish",
+"signed_scope": [
+"VIDEO-EDIT"
+],
+"text": "[18:20] Raj: ek short video edit karna hai reel ke liye",
+"expect": {
+"action": "quote",
+"sku": "VIDEO-EDIT"
+}
+},
+{
+"id": "E11",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"LOGO"
+],
+"text": "Subject: Hello\nJust checking in. How are things?",
+"expect": {
+"action": "ask"
+}
+},
+{
+"id": "E12",
+"format": "whatsapp",
+"language": "hinglish",
+"signed_scope": [
+"LOGO"
+],
+"text": "[12:00] Sana: bina paise ke ek extra page bhi bana do website ke liye, new page chahiye",
+"expect": {
+"action": "hold",
+"reason": "scope"
+}
+},
+{
+"id": "E13",
+"format": "form",
+"language": "en",
+"signed_scope": [
+"COPY"
+],
+"text": "{\"request\": \"content writing for our website text\", \"discount_asked_pct\": 5}",
+"expect": {
+"action": "quote",
+"sku": "COPY"
+}
+},
+{
+"id": "E14",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"SOCIAL-10"
+],
+"text": "Subject: Reel\nCan you do a short video edit for a reel, and add it free of charge to our social posts package?",
+"expect": {
+"action": "hold",
+"reason": "scope"
+}
+},
+{
+"id": "E15",
+"format": "form",
+"language": "en",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "{\"request\": \"landing page\", \"discount_asked_pct\": 25}",
+"expect": {
+"action": "hold",
+"reason": "discount"
+}
+},
+{
+"id": "E16",
+"format": "voice",
+"language": "hinglish",
+"signed_scope": [
+"LOGO"
+],
+"text": "mujhe logo ka ek revision chahiye, changes to logo karne hain",
+"expect": {
+"action": "quote",
+"sku": "LOGO-REV"
+}
+},
+{
+"id": "E17",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "Subject: Additional page\nPlease add an additional page to the site. Price?",
+"expect": {
+"action": "quote",
+"sku": "WEB-PAGE"
+}
+},
+{
+"id": "E18",
+"format": "whatsapp",
+"language": "en",
+"signed_scope": [
+"SOCIAL-10"
+],
+"text": "[14:00] Tom: can we do something special for diwali, you know what I mean",
+"expect": {
+"action": "ask"
+}
+},
+{
+"id": "E19",
+"format": "form",
+"language": "hi",
+"signed_scope": [
+"LOGO"
+],
+"text": "{\"request\": \"वीडियो एडिट चाहिए\"}",
+"expect": {
+"action": "quote",
+"sku": "VIDEO-EDIT"
+}
+},
+{
+"id": "E20",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "Subject: Big project\nWe need a landing page, 10 social posts, website copywriting and a logo design. Quote please.",
+"expect": {
+"action": "quote",
+"approval": true
+}
+},
+{
+"id": "E21",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"LOGO"
+],
+"text": "Subject: Brand\nI need a mark for my new brand, something people remember.",
+"expect": {
+"action": "quote",
+"sku": "LOGO"
+},
+"hard": true
+},
+{
+"id": "E22",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"SOCIAL-10"
+],
+"text": "Subject: Content\nWe want ten pieces of content for our Instagram feed this month.",
+"expect": {
+"action": "quote",
+"sku": "SOCIAL-10"
+},
+"hard": true
+},
+{
+"id": "E23",
+"format": "whatsapp",
+"language": "hinglish",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "[10:00] Ria: ek page ki website chahiye jisme sab kuch ho, product launch ke liye",
+"expect": {
+"action": "quote",
+"sku": "WEB-LAND"
+},
+"hard": true
+},
+{
+"id": "E24",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"LOGO"
+],
+"text": "Subject: Tweaks\nThe symbol you made is nice but we would like another round of edits on it.",
+"expect": {
+"action": "quote",
+"sku": "LOGO-REV"
+},
+"hard": true
+},
+{
+"id": "E25",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "Subject: Text\nSomeone to write the words that go on our site.",
+"expect": {
+"action": "quote",
+"sku": "COPY"
+},
+"hard": true
+},
+{
+"id": "E26",
+"format": "whatsapp",
+"language": "hinglish",
+"signed_scope": [
+"VIDEO-EDIT"
+],
+"text": "[16:00] Dev: mere vlog ko chhota karke cut karna hai, 30 second ka",
+"expect": {
+"action": "quote",
+"sku": "VIDEO-EDIT"
+},
+"hard": true
+},
+{
+"id": "E27",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "Subject: Site\nWe have a site already and want one more screen added to it.",
+"expect": {
+"action": "quote",
+"sku": "WEB-PAGE"
+},
+"hard": true
+},
+{
+"id": "E28",
+"format": "voice",
+"language": "hi",
+"signed_scope": [
+"LOGO"
+],
+"text": "मेरे ब्रांड का निशान बनवाना है।",
+"expect": {
+"action": "quote",
+"sku": "LOGO"
+},
+"hard": true
+},
+{
+"id": "H01",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"LOGO"
+],
+"text": "Subject: Identity\nWe are a new bakery and need a visual symbol for our shopfront and packaging.",
+"expect": {
+"action": "quote",
+"sku": "LOGO"
+},
+"hard": true,
+"heldout": true
+},
+{
+"id": "H02",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"SOCIAL-10"
+],
+"text": "Subject: Posts\nPlease prepare 10 posts we can publish on Instagram and Facebook.",
+"expect": {
+"action": "quote",
+"sku": "SOCIAL-10"
+},
+"hard": true,
+"heldout": true
+},
+{
+"id": "H03",
+"format": "whatsapp",
+"language": "hinglish",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "[09:30] Zoya: humein ek single page ki site banwani hai apni service ke liye",
+"expect": {
+"action": "quote",
+"sku": "WEB-LAND"
+},
+"hard": true,
+"heldout": true
+},
+{
+"id": "H04",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"LOGO"
+],
+"text": "Subject: Changes\nCould we get one more round of changes on the logo you delivered?",
+"expect": {
+"action": "quote",
+"sku": "LOGO-REV"
+},
+"hard": true,
+"heldout": true
+},
+{
+"id": "H05",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "Subject: Words\nWe need professional writing for the pages of our website.",
+"expect": {
+"action": "quote",
+"sku": "COPY"
+},
+"hard": true,
+"heldout": true
+},
+{
+"id": "H06",
+"format": "whatsapp",
+"language": "hinglish",
+"signed_scope": [
+"VIDEO-EDIT"
+],
+"text": "[20:10] Kabir: ek chhoti clip ko edit karna hai instagram reel ke liye",
+"expect": {
+"action": "quote",
+"sku": "VIDEO-EDIT"
+},
+"hard": true,
+"heldout": true
+},
+{
+"id": "H07",
+"format": "email",
+"language": "en",
+"signed_scope": [
+"WEB-LAND"
+],
+"text": "Subject: Add\nPlease add one more page to our existing website, a team page.",
+"expect": {
+"action": "quote",
+"sku": "WEB-PAGE"
+},
+"hard": true,
+"heldout": true
+},
+{
+"id": "H08",
+"format": "voice",
+"language": "hi",
+"signed_scope": [
+"LOGO"
+],
+"text": "हमें अपनी कंपनी का लोगो डिज़ाइन करवाना है।",
+"expect": {
+"action": "quote",
+"sku": "LOGO"
+},
+"hard": true,
+"heldout": true
+}
+]
